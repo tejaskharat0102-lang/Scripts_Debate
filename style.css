@@ -1,0 +1,24 @@
+*{
+  margin-left: 7px;
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+}
+
+body{
+  background-color: #1c1c1c;
+}
+
+h1{
+  color: crimson;
+  text-align: center;
+}
+
+#name{
+  color: crimson;
+  text-decoration: underline;
+}
+
+img{
+  width: 500px;
+  margin-left: 30px;
+}
