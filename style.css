@@ -27,3 +27,8 @@ img{
   width: 500px;
   margin-left: 30px;
 }
+
+footer{
+  position: relative;
+  bottom: 0;
+}
